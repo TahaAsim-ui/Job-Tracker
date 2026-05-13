@@ -1,0 +1,21 @@
+{
+  "name": "jobapply",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "type-check": "pnpm --filter web type-check",
+    "db:start": "PATH=/Applications/Docker.app/Contents/Resources/bin:$PATH supabase start",
+    "db:stop": "PATH=/Applications/Docker.app/Contents/Resources/bin:$PATH supabase stop",
+    "db:reset": "PATH=/Applications/Docker.app/Contents/Resources/bin:$PATH supabase db reset",
+    "db:status": "PATH=/Applications/Docker.app/Contents/Resources/bin:$PATH supabase status"
+  },
+  "devDependencies": {
+    "supabase": "^1.210.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "supabase"
+    ]
+  }
+}

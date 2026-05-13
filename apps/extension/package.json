@@ -1,0 +1,9 @@
+{
+  "name": "extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "JobApply browser extension — Milestone 4",
+  "scripts": {
+    "build": "echo 'Extension build not yet configured — see src/ files'"
+  }
+}
