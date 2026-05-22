@@ -11,6 +11,10 @@ Job Tracker is an in-progress application for organizing job searches, resumes, 
 
 This is an incomplete project. The core structure and several product flows are already present, but the app is still under active development and should be treated as a work in progress rather than a finished production release.
 
+## Current Focus
+
+Recent project maintenance is focused on keeping the job tracking workflow clear and easy to resume: improving documentation, preserving the local development setup, and tightening the path from saved job listings to application follow-up.
+
 ## Tech Stack
 
 - Next.js 15
